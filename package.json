@@ -5,7 +5,7 @@
   "main": "server.js",
   "scripts": {
     "dev": "vite --port 3000 --host",
-    "build": "vite build",
+    "build": "mkdir -p dist && cp -r assets pages index.html dist/",
     "start": "node server.js"
   },
   "dependencies": {

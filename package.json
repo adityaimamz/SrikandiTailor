@@ -1,0 +1,17 @@
+{
+  "name": "srikandi-tailor",
+  "version": "1.0.0",
+  "description": "Imported static site",
+  "main": "server.js",
+  "scripts": {
+    "dev": "vite --port 3000 --host",
+    "build": "echo 'No build step'",
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  },
+  "devDependencies": {
+    "vite": "^8.1.4"
+  }
+}
